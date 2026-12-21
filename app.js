@@ -517,7 +517,8 @@ function renderSettings() {
 
     <div class="card small muted">
       <b>BAM Check ${APP_VERSION}</b><br>
-      A guide for reading food labels, not medical advice. Food data from USDA FoodData Central and Open Food Facts, which can contain mistakes; always check the pack. Fat is the main thing tracked here because it triggers bile release - what counts as "safe" for you is between you and your care team.
+      A guide for reading food labels, not medical advice. Food data from USDA FoodData Central and Open Food Facts, which can contain mistakes; always check the pack. Fat is the main thing tracked here because it triggers bile release - what counts as "safe" for you is between you and your care team.<br><br>
+      &copy; 2026 BAM Check. Scraping or bulk-copying this app, republishing it, and using it to train, tune or supply an AI system are not allowed without permission. To ask, use the <a href="https://github.com/MikieLedingham/bam-check" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">project page on GitHub</a>.
     </div>`;
 }
 

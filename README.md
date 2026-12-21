@@ -5,6 +5,14 @@ malabsorption (BAM), where dietary fat is the main lever. A static web app
 (PWA) - no build step, no backend, no account. All personal data stays in the
 phone's `localStorage`; only the barcode number is sent to look a food up.
 
+## Rights
+
+Scraping or bulk-copying this app, republishing it, and using it to train, tune or supply an AI
+system are not allowed without permission (the same line is in the app under Settings, and the page carries
+`noai` and `tdm-reservation` meta tags). These are statements and requests, not locks: the code sits in a
+public repository so that GitHub Pages can serve it, and GitHub lets anyone view and fork a public repository.
+To ask for permission, use the project page on GitHub.
+
 ## Run it
 
 ```

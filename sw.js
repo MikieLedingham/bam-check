@@ -1,7 +1,7 @@
 // Keeps the app itself (not food data) available with no signal.
 // Stale-while-revalidate: open instantly from the cache, refresh it in the
 // background so the next launch has any update.
-const CACHE = 'bam-check-v2';
+const CACHE = 'bam-check-v3';
 const SHELL = [
   './',
   'index.html',
